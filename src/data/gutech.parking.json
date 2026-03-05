@@ -1,0 +1,314 @@
+{
+  "campusId": "gutech_main",
+  "updatedAt": "2026-03-05T00:00:00.000Z",
+  "zones": [
+    {
+      "id": "zone_1",
+      "nameAr": "المنطقة 1",
+      "nameEn": "Zone 1",
+      "entryPoint": {
+        "latitude": 23.5949,
+        "longitude": 58.1904
+      },
+      "polygon": [
+        {
+          "latitude": 23.59518,
+          "longitude": 58.19011
+        },
+        {
+          "latitude": 23.59518,
+          "longitude": 58.19103
+        },
+        {
+          "latitude": 23.59456,
+          "longitude": 58.19103
+        },
+        {
+          "latitude": 23.59456,
+          "longitude": 58.19011
+        }
+      ],
+      "virtualBounds": {
+        "x": 0.08,
+        "y": 0.52,
+        "width": 0.82,
+        "height": 0.4
+      }
+    },
+    {
+      "id": "zone_2",
+      "nameAr": "المنطقة 2",
+      "nameEn": "Zone 2",
+      "entryPoint": {
+        "latitude": 23.59542,
+        "longitude": 58.19061
+      },
+      "polygon": [
+        {
+          "latitude": 23.59566,
+          "longitude": 58.19013
+        },
+        {
+          "latitude": 23.59566,
+          "longitude": 58.19101
+        },
+        {
+          "latitude": 23.59522,
+          "longitude": 58.19101
+        },
+        {
+          "latitude": 23.59522,
+          "longitude": 58.19013
+        }
+      ],
+      "virtualBounds": {
+        "x": 0.08,
+        "y": 0.08,
+        "width": 0.82,
+        "height": 0.34
+      }
+    }
+  ],
+  "spots": [
+    {
+      "id": "s_z1_01",
+      "zoneId": "zone_1",
+      "label": "Z1-A-01",
+      "location": {
+        "latitude": 23.59496,
+        "longitude": 58.1902
+      },
+      "status": "available",
+      "priority": 1,
+      "virtualPosition": {
+        "x": 0.13,
+        "y": 0.58
+      }
+    },
+    {
+      "id": "s_z1_02",
+      "zoneId": "zone_1",
+      "label": "Z1-A-02",
+      "location": {
+        "latitude": 23.59495,
+        "longitude": 58.19029
+      },
+      "status": "occupied",
+      "priority": 2,
+      "virtualPosition": {
+        "x": 0.2,
+        "y": 0.58
+      }
+    },
+    {
+      "id": "s_z1_03",
+      "zoneId": "zone_1",
+      "label": "Z1-A-03",
+      "location": {
+        "latitude": 23.59495,
+        "longitude": 58.19038
+      },
+      "status": "available",
+      "priority": 3,
+      "virtualPosition": {
+        "x": 0.27,
+        "y": 0.58
+      }
+    },
+    {
+      "id": "s_z1_04",
+      "zoneId": "zone_1",
+      "label": "Z1-A-04",
+      "location": {
+        "latitude": 23.59495,
+        "longitude": 58.19047
+      },
+      "status": "unknown",
+      "priority": 4,
+      "virtualPosition": {
+        "x": 0.34,
+        "y": 0.58
+      }
+    },
+    {
+      "id": "s_z1_05",
+      "zoneId": "zone_1",
+      "label": "Z1-B-01",
+      "location": {
+        "latitude": 23.59483,
+        "longitude": 58.1902
+      },
+      "status": "occupied",
+      "priority": 5,
+      "virtualPosition": {
+        "x": 0.13,
+        "y": 0.68
+      }
+    },
+    {
+      "id": "s_z1_06",
+      "zoneId": "zone_1",
+      "label": "Z1-B-02",
+      "location": {
+        "latitude": 23.59483,
+        "longitude": 58.19029
+      },
+      "status": "available",
+      "priority": 6,
+      "virtualPosition": {
+        "x": 0.2,
+        "y": 0.68
+      }
+    },
+    {
+      "id": "s_z1_07",
+      "zoneId": "zone_1",
+      "label": "Z1-B-03",
+      "location": {
+        "latitude": 23.59483,
+        "longitude": 58.19038
+      },
+      "status": "occupied",
+      "priority": 7,
+      "virtualPosition": {
+        "x": 0.27,
+        "y": 0.68
+      }
+    },
+    {
+      "id": "s_z1_08",
+      "zoneId": "zone_1",
+      "label": "Z1-B-04",
+      "location": {
+        "latitude": 23.59483,
+        "longitude": 58.19047
+      },
+      "status": "available",
+      "priority": 8,
+      "virtualPosition": {
+        "x": 0.34,
+        "y": 0.68
+      }
+    },
+    {
+      "id": "s_z2_01",
+      "zoneId": "zone_2",
+      "label": "Z2-A-01",
+      "location": {
+        "latitude": 23.59552,
+        "longitude": 58.19024
+      },
+      "status": "occupied",
+      "priority": 1,
+      "virtualPosition": {
+        "x": 0.14,
+        "y": 0.16
+      }
+    },
+    {
+      "id": "s_z2_02",
+      "zoneId": "zone_2",
+      "label": "Z2-A-02",
+      "location": {
+        "latitude": 23.59552,
+        "longitude": 58.19033
+      },
+      "status": "available",
+      "priority": 2,
+      "virtualPosition": {
+        "x": 0.22,
+        "y": 0.16
+      }
+    },
+    {
+      "id": "s_z2_03",
+      "zoneId": "zone_2",
+      "label": "Z2-A-03",
+      "location": {
+        "latitude": 23.59552,
+        "longitude": 58.19042
+      },
+      "status": "occupied",
+      "priority": 3,
+      "virtualPosition": {
+        "x": 0.3,
+        "y": 0.16
+      }
+    },
+    {
+      "id": "s_z2_04",
+      "zoneId": "zone_2",
+      "label": "Z2-A-04",
+      "location": {
+        "latitude": 23.59552,
+        "longitude": 58.19051
+      },
+      "status": "available",
+      "priority": 4,
+      "virtualPosition": {
+        "x": 0.38,
+        "y": 0.16
+      }
+    },
+    {
+      "id": "s_z2_05",
+      "zoneId": "zone_2",
+      "label": "Z2-B-01",
+      "location": {
+        "latitude": 23.59539,
+        "longitude": 58.19024
+      },
+      "status": "available",
+      "priority": 5,
+      "virtualPosition": {
+        "x": 0.14,
+        "y": 0.28
+      }
+    },
+    {
+      "id": "s_z2_06",
+      "zoneId": "zone_2",
+      "label": "Z2-B-02",
+      "location": {
+        "latitude": 23.59539,
+        "longitude": 58.19033
+      },
+      "status": "unknown",
+      "priority": 6,
+      "virtualPosition": {
+        "x": 0.22,
+        "y": 0.28
+      }
+    },
+    {
+      "id": "s_z2_07",
+      "zoneId": "zone_2",
+      "label": "Z2-B-03",
+      "location": {
+        "latitude": 23.59539,
+        "longitude": 58.19042
+      },
+      "status": "available",
+      "priority": 7,
+      "virtualPosition": {
+        "x": 0.3,
+        "y": 0.28
+      }
+    },
+    {
+      "id": "s_z2_08",
+      "zoneId": "zone_2",
+      "label": "Z2-B-04",
+      "location": {
+        "latitude": 23.59539,
+        "longitude": 58.19051
+      },
+      "status": "occupied",
+      "priority": 8,
+      "virtualPosition": {
+        "x": 0.38,
+        "y": 0.28
+      }
+    }
+  ]
+}
